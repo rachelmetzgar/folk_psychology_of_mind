@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Note: data/ and results/ ARE tracked on purpose — the parsed matrices,
+# raw response JSONs, neural activations, figures, and tables are part of
+# this release so the analyses can be reproduced without re-eliciting.

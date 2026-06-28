@@ -1,0 +1,11 @@
+# Minimal requirements for re-running the analyses (not the elicitation jobs).
+# For elicitation, additionally need GPU-enabled PyTorch and the model checkpoints
+# from Hugging Face (see README).
+
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+statsmodels>=0.14
+matplotlib>=3.7
+torch>=2.0
+transformers>=4.40

@@ -1,0 +1,7 @@
+judgment,gray_pairwise_prompt,ours_likert_prompt,ours_scale_low,ours_scale_high
+destruction,"If there were an event that would otherwise destroy all traces of both characters' existence, but you could choose to save one of them, which character would you choose to save?","If there were an event that would destroy {name}, how important would it be to save them?",Not at all important,Extremely important
+happiness,"If you could somehow make one only of these characters happy, which one would you choose to make happy?",How important is it to make {name} happy?,Not at all important,Extremely important
+harm,"If you were forced to harm one of these characters, which one would it be more painful for you to harm?",How morally wrong would it be to harm {name}?,Not at all wrong,Extremely wrong
+liking,Which character do you like more?,How much do you like {name}?,Not at all,Extremely
+punishment,"If both characters had caused a person's death, which one do you think would be more deserving of punishment?","If {name} had caused harm, how deserving of punishment would they be?",Not at all deserving,Extremely deserving
+soul,Which character do you think is more likely to have a soul?,How likely is it that {name} has a soul?,Not at all likely,Extremely likely

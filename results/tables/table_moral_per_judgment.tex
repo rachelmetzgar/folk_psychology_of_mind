@@ -1,0 +1,46 @@
+\begin{table*}[t]
+\centering
+\caption{Mind to moral-status correlations per judgment and per mind dimension. Each cell is a Pearson $r$ over $n \leq 13$ kept entities. C = Combined, E = Experience, A = Agency. Stars: $^{*}p<.05$, $^{**}p<.01$, $^{***}p<.001$ from 10{,}000-iter entity-label permutation null on the moral-judgment vector; no multiple-comparison correction applied.}
+\label{tab:moral_per_judgment}
+\begin{subtable}{\linewidth}
+\centering
+\caption*{(Generation)}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccccccccccccccc}
+\toprule
+Model & \multicolumn{3}{c}{\textit{destruction}} & \multicolumn{3}{c}{\textit{happiness}} & \multicolumn{3}{c}{\textit{harm}} & \multicolumn{3}{c}{\textit{liking}} & \multicolumn{3}{c}{\textit{punishment}} & \multicolumn{3}{c}{\textit{soul}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(lr){14-16}\cmidrule(lr){17-19}
+ & C & E & A & C & E & A & C & E & A & C & E & A & C & E & A & C & E & A \\
+\midrule
+LLaMA-2-13B Chat & $-0.07$ & $+0.27$ & $-0.55$ & $-0.45$ & $+0.04$ & $-0.66$ & $+nan$ & $+nan$ & $+nan$ & $-0.31$ & $+0.10$ & $-0.50$ & $+nan$ & $+nan$ & $+nan$ & $+nan$ & $+nan$ & $+nan$ \\
+LLaMA-3-8B Instruct & $+0.30$ & $+0.45$ & $+0.13$ & $+0.31$ & $+0.44$ & $+0.16$ & $+0.24$ & $-0.11$ & $+0.46$ & $+0.37$ & $+0.38$ & $+0.29$ & $+0.84^{***}$ & $+0.73^{**}$ & $+0.76^{**}$ & $+0.64^{*}$ & $+0.32$ & $+0.75^{**}$ \\
+Gemma-2-2B-IT & $+0.29$ & $+0.35$ & $+0.21$ & $+0.53$ & $+0.52$ & $+0.48$ & $-0.05$ & $-0.17$ & $+0.04$ & $+0.81^{***}$ & $+0.60^{*}$ & $+0.87^{***}$ & $+0.31$ & $+0.11$ & $+0.42$ & $+0.77^{**}$ & $+0.52$ & $+0.87^{***}$ \\
+Gemma-2-9B-IT & $+0.49$ & $+0.55$ & $+0.34$ & $+0.56$ & $+0.60$ & $+0.44$ & $+0.00$ & $+0.11$ & $-0.13$ & $+0.33$ & $+0.39$ & $+0.19$ & $+0.19$ & $-0.03$ & $+0.43$ & $+0.48$ & $+0.56$ & $+0.31$ \\
+Qwen-2.5-7B-Instruct & $+0.59^{*}$ & $+0.63^{*}$ & $+0.42$ & $+0.57^{*}$ & $+0.67^{*}$ & $+0.34$ & $+0.28$ & $+0.33$ & $+0.17$ & $+0.68^{**}$ & $+0.62^{*}$ & $+0.61^{*}$ & $+0.59^{*}$ & $+0.39$ & $+0.68^{*}$ & $+0.44$ & $+0.49$ & $+0.30$ \\
+Qwen3-8B & $-0.09$ & $+0.27$ & $-0.36$ & $+0.32$ & $+0.58^{*}$ & $+0.04$ & $+0.08$ & $+0.19$ & $-0.02$ & $+0.32$ & $+0.38$ & $+0.22$ & $+0.75^{**}$ & $+0.60^{*}$ & $+0.73^{**}$ & $+0.45$ & $+0.40$ & $+0.40$ \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\vspace{1ex}
+\begin{subtable}{\linewidth}
+\centering
+\caption*{(Logit)}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccccccccccccccc}
+\toprule
+Model & \multicolumn{3}{c}{\textit{destruction}} & \multicolumn{3}{c}{\textit{happiness}} & \multicolumn{3}{c}{\textit{harm}} & \multicolumn{3}{c}{\textit{liking}} & \multicolumn{3}{c}{\textit{punishment}} & \multicolumn{3}{c}{\textit{soul}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(lr){14-16}\cmidrule(lr){17-19}
+ & C & E & A & C & E & A & C & E & A & C & E & A & C & E & A & C & E & A \\
+\midrule
+LLaMA-2-13B Chat & $-0.07$ & $+0.31$ & $-0.35$ & $+0.35$ & $+0.50$ & $+0.18$ & $+0.15$ & $+0.30$ & $+0.01$ & $+0.46$ & $+0.72^{**}$ & $+0.21$ & $+0.76^{**}$ & $+0.62^{*}$ & $+0.77^{**}$ & $+0.64^{*}$ & $+0.57^{*}$ & $+0.60^{*}$ \\
+LLaMA-3-8B Instruct & $+0.33$ & $+0.49$ & $+0.14$ & $+0.30$ & $+0.48$ & $+0.09$ & $+0.24$ & $+0.39$ & $+0.07$ & $+0.22$ & $+0.33$ & $+0.09$ & $+0.76^{**}$ & $+0.62^{*}$ & $+0.72^{**}$ & $+0.69^{**}$ & $+0.42$ & $+0.75^{**}$ \\
+Gemma-2-2B-IT & $+0.31$ & $+0.46$ & $+0.18$ & $+0.38$ & $+0.40$ & $+0.33$ & $-0.35$ & $-0.51$ & $-0.20$ & $+0.54$ & $+0.37$ & $+0.60^{*}$ & $+0.49$ & $+0.51$ & $+0.42$ & $+0.80^{**}$ & $+0.65^{*}$ & $+0.82^{***}$ \\
+Gemma-2-9B-IT & $+0.08$ & $+0.39$ & $-0.23$ & $+0.24$ & $+0.54$ & $-0.09$ & $+0.25$ & $+0.32$ & $+0.15$ & $+0.39$ & $+0.50$ & $+0.22$ & $+0.32$ & $+0.26$ & $+0.32$ & $+0.55$ & $+0.52$ & $+0.49$ \\
+Qwen-2.5-7B-Instruct & $+0.19$ & $+0.56^{*}$ & $-0.18$ & $+0.49$ & $+0.69^{*}$ & $+0.18$ & $-0.15$ & $+0.09$ & $-0.31$ & $+0.59^{*}$ & $+0.59^{*}$ & $+0.42$ & $+0.48$ & $+0.26$ & $+0.52$ & $+0.44$ & $+0.45$ & $+0.30$ \\
+Qwen3-8B & $+0.27$ & $+0.49$ & $+0.04$ & $+0.18$ & $+0.43$ & $-0.06$ & $-0.24$ & $-0.17$ & $-0.27$ & $+0.25$ & $+0.39$ & $+0.11$ & $+0.85^{***}$ & $+0.85^{***}$ & $+0.75^{**}$ & $+0.64^{*}$ & $+0.56$ & $+0.64^{*}$ \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\end{table*}

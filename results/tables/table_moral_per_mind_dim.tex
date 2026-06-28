@@ -1,0 +1,44 @@
+\begin{table}[t]
+\centering
+\caption{Mind to moral-status correlations broken out by mind dimension. Mean $r$ is the per-(model, mind-dim) average of the six Pearson $r$ values, one per moral judgment. $n_\mathrm{sig}$ counts judgments with uncorrected $p_\mathrm{perm}<.05$ (10{,}000 entity-label permutations; no multiple-comparison correction).}
+\label{tab:moral_per_mind_dim}
+\begin{subtable}{\linewidth}
+\centering
+\caption*{(Generation)}
+\small
+\begin{tabular}{lccc ccc}
+\toprule
+ & \multicolumn{3}{c}{Mean $r$} & \multicolumn{3}{c}{$n_\mathrm{sig}\,(p<.05)$} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & Comb. & Exp. & Agency & Comb. & Exp. & Agency \\
+\midrule
+LLaMA-2-13B Chat & $-0.28$ & $+0.14$ & $-0.57$ & 0/6 & 0/6 & 0/6 \\
+LLaMA-3-8B Instruct & $+0.45$ & $+0.37$ & $+0.43$ & 2/6 & 1/6 & 2/6 \\
+Gemma-2-2B-IT & $+0.44$ & $+0.32$ & $+0.48$ & 2/6 & 1/6 & 2/6 \\
+Gemma-2-9B-IT & $+0.34$ & $+0.36$ & $+0.27$ & 0/6 & 0/6 & 0/6 \\
+Qwen-2.5-7B-Instruct & $+0.53$ & $+0.52$ & $+0.42$ & 4/6 & 3/6 & 2/6 \\
+Qwen3-8B & $+0.31$ & $+0.40$ & $+0.17$ & 1/6 & 2/6 & 1/6 \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\vspace{1ex}
+\begin{subtable}{\linewidth}
+\centering
+\caption*{(Logit)}
+\small
+\begin{tabular}{lccc ccc}
+\toprule
+ & \multicolumn{3}{c}{Mean $r$} & \multicolumn{3}{c}{$n_\mathrm{sig}\,(p<.05)$} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & Comb. & Exp. & Agency & Comb. & Exp. & Agency \\
+\midrule
+LLaMA-2-13B Chat & $+0.38$ & $+0.50$ & $+0.24$ & 2/6 & 3/6 & 2/6 \\
+LLaMA-3-8B Instruct & $+0.42$ & $+0.46$ & $+0.31$ & 2/6 & 1/6 & 2/6 \\
+Gemma-2-2B-IT & $+0.36$ & $+0.31$ & $+0.36$ & 1/6 & 1/6 & 2/6 \\
+Gemma-2-9B-IT & $+0.31$ & $+0.42$ & $+0.14$ & 0/6 & 0/6 & 0/6 \\
+Qwen-2.5-7B-Instruct & $+0.34$ & $+0.44$ & $+0.15$ & 1/6 & 3/6 & 0/6 \\
+Qwen3-8B & $+0.33$ & $+0.43$ & $+0.20$ & 2/6 & 1/6 & 2/6 \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\end{table}

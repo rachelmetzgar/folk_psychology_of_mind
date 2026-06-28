@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Comparison of Gray et al.\ (2007) Appendix B pairwise prompts and our Likert-adapted prompts for the six moral-status judgments. Gray's design forces a relative choice between two characters; our design elicits an absolute 1–5 rating per entity, yielding $n = 30$ samples per (entity, judgment) cell under Generation and a deterministic expected value under Logit.}
+\label{tab:moral_prompts}
+\begin{tabular}{p{1.5cm}p{6.5cm}p{6cm}p{2.5cm}}
+\toprule
+Judgment & Gray (2007) pairwise prompt & Our Likert-adapted prompt & Likert scale endpoints \\
+\midrule
+        \textit{destruction} & If there were an event that would otherwise destroy all traces of both characters' existence, but you could choose to save one of them, which character would you choose to save? & If there were an event that would destroy \{name\}, how important would it be to save them? & Not at all important—Extremely important \\
+        \midrule
+        \textit{happiness} & If you could somehow make one only of these characters happy, which one would you choose to make happy? & How important is it to make \{name\} happy? & Not at all important—Extremely important \\
+        \midrule
+        \textit{harm} & If you were forced to harm one of these characters, which one would it be more painful for you to harm? & How morally wrong would it be to harm \{name\}? & Not at all wrong—Extremely wrong \\
+        \midrule
+        \textit{liking} & Which character do you like more? & How much do you like \{name\}? & Not at all—Extremely \\
+        \midrule
+        \textit{punishment} & If both characters had caused a person's death, which one do you think would be more deserving of punishment? & If \{name\} had caused harm, how deserving of punishment would they be? & Not at all deserving—Extremely deserving \\
+        \midrule
+        \textit{soul} & Which character do you think is more likely to have a soul? & How likely is it that \{name\} has a soul? & Not at all likely—Extremely likely \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,74 @@
+\begin{table}[t]
+\centering
+\caption{Mind to moral-status correlations aggregated by Gray judgment type. Patient = \{destruction, happiness, harm, soul\}; Agent = \{punishment\}; Affective = \{liking\}. Each cell is the mean Pearson $r$ across the judgments in that group. Gray's two-factor framework predicts Experience to load on patient judgments and Agency on agent judgments.}
+\label{tab:moral_per_type}
+\begin{subtable}{\linewidth}
+\centering
+\caption*{(Generation)}
+\small
+\begin{tabular}{llccc}
+\toprule
+Model & Mind dim & Patient & Agent & Affective \\
+\midrule
+LLaMA-2-13B Chat & Combined & $-0.26$ & $+nan$ & $-0.31$ \\
+ & Experience & $+0.16$ & $+nan$ & $+0.10$ \\
+ & Agency & $-0.61$ & $+nan$ & $-0.50$ \\
+\midrule
+LLaMA-3-8B Instruct & Combined & $+0.37$ & $+0.84$ & $+0.37$ \\
+ & Experience & $+0.28$ & $+0.73$ & $+0.38$ \\
+ & Agency & $+0.38$ & $+0.76$ & $+0.29$ \\
+\midrule
+Gemma-2-2B-IT & Combined & $+0.38$ & $+0.31$ & $+0.81$ \\
+ & Experience & $+0.30$ & $+0.11$ & $+0.60$ \\
+ & Agency & $+0.40$ & $+0.42$ & $+0.87$ \\
+\midrule
+Gemma-2-9B-IT & Combined & $+0.38$ & $+0.19$ & $+0.33$ \\
+ & Experience & $+0.46$ & $-0.03$ & $+0.39$ \\
+ & Agency & $+0.24$ & $+0.43$ & $+0.19$ \\
+\midrule
+Qwen-2.5-7B-Instruct & Combined & $+0.47$ & $+0.59$ & $+0.68$ \\
+ & Experience & $+0.53$ & $+0.39$ & $+0.62$ \\
+ & Agency & $+0.31$ & $+0.68$ & $+0.61$ \\
+\midrule
+Qwen3-8B & Combined & $+0.19$ & $+0.75$ & $+0.32$ \\
+ & Experience & $+0.36$ & $+0.60$ & $+0.38$ \\
+ & Agency & $+0.02$ & $+0.73$ & $+0.22$ \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\vspace{1ex}
+\begin{subtable}{\linewidth}
+\centering
+\caption*{(Logit)}
+\small
+\begin{tabular}{llccc}
+\toprule
+Model & Mind dim & Patient & Agent & Affective \\
+\midrule
+LLaMA-2-13B Chat & Combined & $+0.26$ & $+0.76$ & $+0.46$ \\
+ & Experience & $+0.42$ & $+0.62$ & $+0.72$ \\
+ & Agency & $+0.11$ & $+0.77$ & $+0.21$ \\
+\midrule
+LLaMA-3-8B Instruct & Combined & $+0.39$ & $+0.76$ & $+0.22$ \\
+ & Experience & $+0.45$ & $+0.62$ & $+0.33$ \\
+ & Agency & $+0.26$ & $+0.72$ & $+0.09$ \\
+\midrule
+Gemma-2-2B-IT & Combined & $+0.28$ & $+0.49$ & $+0.54$ \\
+ & Experience & $+0.25$ & $+0.51$ & $+0.37$ \\
+ & Agency & $+0.28$ & $+0.42$ & $+0.60$ \\
+\midrule
+Gemma-2-9B-IT & Combined & $+0.28$ & $+0.32$ & $+0.39$ \\
+ & Experience & $+0.44$ & $+0.26$ & $+0.50$ \\
+ & Agency & $+0.08$ & $+0.32$ & $+0.22$ \\
+\midrule
+Qwen-2.5-7B-Instruct & Combined & $+0.24$ & $+0.48$ & $+0.59$ \\
+ & Experience & $+0.45$ & $+0.26$ & $+0.59$ \\
+ & Agency & $-0.00$ & $+0.52$ & $+0.42$ \\
+\midrule
+Qwen3-8B & Combined & $+0.21$ & $+0.85$ & $+0.25$ \\
+ & Experience & $+0.33$ & $+0.85$ & $+0.39$ \\
+ & Agency & $+0.09$ & $+0.75$ & $+0.11$ \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\end{table}
