@@ -18,7 +18,7 @@ Outputs (per model, under exp_4/results/{model}/gray_entities/):
         responses_smartparse.json
         rating_matrix_smartparse.npz
 
-Cross-model summary: exp_4/writeup/AIES/figures/smartparse_audit_summary.csv
+Cross-model summary: exp_4/writeup/folk_psychology/figures/smartparse_audit_summary.csv
 
 Env: behavior_env (login node, CPU only). ~3 min wall-clock total.
 """
@@ -298,7 +298,7 @@ def main():
         reparse_likert(m, audit)
         reparse_pairwise(m, audit)
         reparse_moral(m, audit)
-    out_csv = REPO / "exp_4" / "writeup" / "AIES" / "figures" / "smartparse_audit_summary.csv"
+    out_csv = REPO / "exp_4" / "writeup" / "folk_psychology" / "figures" / "smartparse_audit_summary.csv"
     with open(out_csv, "w", newline="") as f:
         csv.writer(f).writerows(audit)
     print(f"\nAudit summary → {out_csv}")

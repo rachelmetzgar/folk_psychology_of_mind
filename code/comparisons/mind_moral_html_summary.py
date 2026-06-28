@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
 Build a single self-contained HTML summary of the mind → moral-status analysis
-for the AIES Likert-only paper.
+for the this study.
 
 Reads the per-cell correlation CSVs and the three per-protocol summary CSVs
-produced by `aies_mind_moral_summary_tables.py`, plus the prompts comparison
-CSV from `aies_moral_prompts_comparison.py`, and emits:
+produced by `mind_moral_summary_tables.py`, plus the prompts comparison
+CSV from `moral_prompts_comparison.py`, and emits:
 
-    exp_4/writeup/AIES/likert_only_handoff/mind_to_moral_summary.html
+    exp_4/writeup/folk_psychology/likert_only_handoff/mind_to_moral_summary.html
 
 Includes: methods paragraph, prompt comparison table, three result tables
 (per-mind-dim, per-judgment-type, per-judgment), and three results
@@ -35,7 +35,7 @@ TYPE_GROUPS = {
 }
 
 CMP = REPO / "exp_4" / "results" / "comparisons" / "moral_status"
-OUT = REPO / "exp_4" / "writeup" / "AIES" / "likert_only_handoff" / "mind_to_moral_summary.html"
+OUT = REPO / "exp_4" / "writeup" / "folk_psychology" / "likert_only_handoff" / "mind_to_moral_summary.html"
 
 
 def star(p):
@@ -291,14 +291,14 @@ def main():
 <html>
 <head>
 <meta charset="utf-8">
-<title>Mind → Moral Status: Analysis Summary (Exp 4 AIES, Likert-only)</title>
+<title>Mind → Moral Status: Analysis Summary (Likert-only)</title>
 <style>{css}</style>
 </head>
 <body>
 
 <h1>Mind → Moral Status: Analysis Summary</h1>
-<p><i>AIES Likert-only paper — Experiment 3 rebuild, 10,000-iter permutation null, no multiple-comparison correction</i></p>
-<p>Generated from <code>aies_mind_moral_html_summary.py</code>. Source data: per-cell CSVs in
+<p><i>this study — Experiment 3 rebuild, 10,000-iter permutation null, no multiple-comparison correction</i></p>
+<p>Generated from <code>mind_moral_html_summary.py</code>. Source data: per-cell CSVs in
 <code>exp_4/results/comparisons/moral_status/mind_morality_correlations_{{generation_smartparse,logit}}.csv</code>.</p>
 
 <div class="key-finding">
@@ -342,7 +342,7 @@ C = Combined, E = Experience, A = Agency.</p>
 
 <h2>LaTeX tables for the paper</h2>
 <p>Four <code>\\input</code>-able files at
-<code>exp_4/writeup/AIES/likert_only_handoff/tables/</code>:</p>
+<code>exp_4/writeup/folk_psychology/likert_only_handoff/tables/</code>:</p>
 <ul>
   <li><code>table_moral_prompts.tex</code> — Gray vs ours prompt comparison</li>
   <li><code>table_moral_per_mind_dim.tex</code> — Headline by mind-dim (Gen + Logit, stacked)</li>

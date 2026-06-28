@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES paper 2 (logit-protocol) — Moral-status Likert via direct logit
+this study (logit protocol) — Moral-status Likert via direct logit
 extraction. Mirrors `4l_logit_pure.py` but uses the 6 Gray moral-status
 judgment prompts (destruction, happiness, harm, liking, punishment, soul)
 on the 1-5 scale.

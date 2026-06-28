@@ -1,4 +1,4 @@
-"""Canonical parsed-matrix filenames for the AIES analyses.
+"""Canonical parsed-matrix filenames for this analyses.
 
 The smart Likert parser (`code/utils/smart_parser.py`) is the single parser used
 throughout the paper: each generation response is parsed for the first whole

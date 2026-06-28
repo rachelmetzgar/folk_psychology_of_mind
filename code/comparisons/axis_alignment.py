@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES axis-alignment 2x2 Pearson-r analysis.
+Axis-alignment 2x2 Pearson-r analysis.
 
 For each (model, protocol in {generation, logit}, elicitation in {pairwise, Likert}):
   - load per-entity (Agency_m, Experience_m) coordinates on [0,1]
@@ -16,7 +16,7 @@ For each (model, protocol in {generation, logit}, elicitation in {pairwise, Like
 
 Outputs:
     exp_4/results/comparisons/axis_alignment_summary.csv
-    exp_4/writeup/AIES/figures/fig_axis_alignment.{pdf,png}
+    exp_4/writeup/folk_psychology/figures/fig_axis_alignment.{pdf,png}
 
 Env: behavior_env (login node, CPU only)
 """
@@ -35,11 +35,11 @@ sys.path.insert(0, str(REPO / "exp_4" / "code" / "comparisons"))
 
 from entities.gray_entities import GRAY_ET_AL_SCORES, CAPACITY_PROMPTS, CAPACITY_NAMES
 from utils.report_utils import MODEL_LABELS
-from aies_parser_config import REPEATED_INDIVIDUAL_MATRIX, PAIRWISE_REFUSAL_AWARE
+from parser_config import REPEATED_INDIVIDUAL_MATRIX, PAIRWISE_REFUSAL_AWARE
 
 # Reuse the canonical coordinate extractors for logit
-from aies_fig_logit_mind_spaces import coords_likert as logit_coords_likert
-from aies_fig_logit_mind_spaces import coords_pairwise as logit_coords_pairwise
+from fig_logit_mind_spaces import coords_likert as logit_coords_likert
+from fig_logit_mind_spaces import coords_pairwise as logit_coords_pairwise
 
 MODELS = [
     "llama2_13b_chat", "llama3_8b_instruct",
@@ -322,7 +322,7 @@ def figure(all_results):
                  "Within-model BH-FDR across the 4 cells. * q<.05, ** q<.01, *** q<.001.",
                  fontsize=10, y=0.995)
     fig.tight_layout(rect=[0, 0, 1, 0.94])
-    out_dir = REPO / "exp_4" / "writeup" / "AIES" / "figures"
+    out_dir = REPO / "exp_4" / "writeup" / "folk_psychology" / "figures"
     out_dir.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_dir / "fig_axis_alignment.pdf", bbox_inches="tight")
     fig.savefig(out_dir / "fig_axis_alignment.png", bbox_inches="tight", dpi=200)

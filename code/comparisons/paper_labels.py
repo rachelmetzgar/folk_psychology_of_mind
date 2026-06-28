@@ -6,7 +6,7 @@ file so the generators run on the shipped snapshot without absolute paths.
 """
 from pathlib import Path
 
-# github/ repo root (this file is github/code/comparisons/aies_paper_labels.py)
+# github/ repo root (this file is github/code/comparisons/paper_labels.py)
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 # Instruction-tuned models in paper column order, with the paper's abbreviations.

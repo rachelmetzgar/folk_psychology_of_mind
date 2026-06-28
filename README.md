@@ -16,15 +16,15 @@ judgments. It comprises three experiments, reported as **Figures 1–3** and
 | Item | What | Produced by |
 |---|---|---|
 | **Fig. 1** | Human reference geometry (Gray et al. 2007) | `results/figures/reference/fig1_gray_2007_published.png` |
-| **Fig. 2** | Per-model 2-D mind-perception spaces (generation vs logit) | `code/comparisons/aies_fig2_mind_spaces.py` |
-| **Fig. 3** | Layerwise neural RDM–RSA (uncorrected permutation p) | `code/comparisons/aies_neural_rsa_10k_perms.py` |
-| **Table 1** | Exp 1 per-entity / per-capacity refusal rates | `code/comparisons/aies_refusal_tables.py` |
-| **Table 2** | Exp 1 axis-alignment 2×2 Pearson correlations | `code/comparisons/aies_axis_alignment.py` |
-| **Table 3** | Exp 1 orthogonal Procrustes alignment | `code/comparisons/aies_procrustes_table.py` |
-| **Table 4** | Exp 3 moral-status judgment prompts | `code/comparisons/aies_moral_prompts_comparison.py` |
-| **Table 5** | Exp 3 per-entity / per-judgment refusal rates | `code/comparisons/aies_refusal_tables.py` |
-| **Table 6** | Exp 3 mind→moral Pearson r per (model, mind-dim, judgment) | `code/comparisons/aies_mind_moral_summary_tables.py` |
-| **Table 7** | Exp 3 mind→moral r grouped by Gray's moral typology | `code/comparisons/aies_mind_moral_summary_tables.py` |
+| **Fig. 2** | Per-model 2-D mind-perception spaces (generation vs logit) | `code/comparisons/fig2_mind_spaces.py` |
+| **Fig. 3** | Layerwise neural RDM–RSA (uncorrected permutation p) | `code/comparisons/neural_rsa_10k_perms.py` |
+| **Table 1** | Exp 1 per-entity / per-capacity refusal rates | `code/comparisons/refusal_tables.py` |
+| **Table 2** | Exp 1 axis-alignment 2×2 Pearson correlations | `code/comparisons/axis_alignment.py` |
+| **Table 3** | Exp 1 orthogonal Procrustes alignment | `code/comparisons/procrustes_table.py` |
+| **Table 4** | Exp 3 moral-status judgment prompts | `code/comparisons/moral_prompts_comparison.py` |
+| **Table 5** | Exp 3 per-entity / per-judgment refusal rates | `code/comparisons/refusal_tables.py` |
+| **Table 6** | Exp 3 mind→moral Pearson r per (model, mind-dim, judgment) | `code/comparisons/mind_moral_summary_tables.py` |
+| **Table 7** | Exp 3 mind→moral r grouped by Gray's moral typology | `code/comparisons/mind_moral_summary_tables.py` |
 
 ## Repository layout
 
@@ -51,26 +51,26 @@ github/
 │   │       ├── 2_logit_likert_judgments.py
 │   │       └── 6_correlate_with_mind.py  10k-perm Pearson r per cell
 │   ├── comparisons/            Cross-model aggregation, RSA, figures, tables
-│   │   ├── aies_paper_labels.py          Shared display labels (table generators)
-│   │   ├── aies_axis_alignment.py        Axis-alignment 2×2 + Procrustes (Tables 2, 3)
-│   │   ├── aies_procrustes_table.py      Procrustes LaTeX (Table 3)
-│   │   ├── aies_refusal_tables.py        Refusal-rate LaTeX (Tables 1, 5)
-│   │   ├── aies_fig2_mind_spaces.py      Combined mind-space figure (Fig. 2)
-│   │   ├── aies_fig_logit_mind_spaces.py Logit per-entity coords (used by axis alignment)
-│   │   ├── aies_mind_space_icons.py      Icon-plotting helper for Fig. 2
-│   │   ├── aies_neural_rsa_10k_perms.py  Exp 2 layerwise 10k-perm Spearman ρ (Fig. 3)
-│   │   ├── aies_parser_config.py         Canonical (smart-parse) matrix filenames
-│   │   ├── aies_smart_reparse.py         Build smart-parsed matrices from raw responses
-│   │   ├── aies_mind_moral_summary_tables.py    Exp 3 summary tables (Tables 6, 7)
-│   │   ├── aies_mind_moral_html_summary.py      Exp 3 self-contained HTML
-│   │   ├── aies_moral_per_entity_ratings.py     Exp 3 per-cell rating tables
-│   │   ├── aies_moral_prompts_comparison.py     Judgment-prompt table (Table 4)
-│   │   ├── aies_per_entity_score_tables.py      Per-entity score tables (supplementary)
-│   │   └── aies_refusal_audit_for_paper.py      Sampled refusal examples (discussion)
+│   │   ├── paper_labels.py          Shared display labels (table generators)
+│   │   ├── axis_alignment.py        Axis-alignment 2×2 + Procrustes (Tables 2, 3)
+│   │   ├── procrustes_table.py      Procrustes LaTeX (Table 3)
+│   │   ├── refusal_tables.py        Refusal-rate LaTeX (Tables 1, 5)
+│   │   ├── fig2_mind_spaces.py      Combined mind-space figure (Fig. 2)
+│   │   ├── fig_logit_mind_spaces.py Logit per-entity coords (used by axis alignment)
+│   │   ├── mind_space_icons.py      Icon-plotting helper for Fig. 2
+│   │   ├── neural_rsa_10k_perms.py  Exp 2 layerwise 10k-perm Spearman ρ (Fig. 3)
+│   │   ├── parser_config.py         Canonical (smart-parse) matrix filenames
+│   │   ├── smart_reparse.py         Build smart-parsed matrices from raw responses
+│   │   ├── mind_moral_summary_tables.py    Exp 3 summary tables (Tables 6, 7)
+│   │   ├── mind_moral_html_summary.py      Exp 3 self-contained HTML
+│   │   ├── moral_per_entity_ratings.py     Exp 3 per-cell rating tables
+│   │   ├── moral_prompts_comparison.py     Judgment-prompt table (Table 4)
+│   │   ├── per_entity_score_tables.py      Per-entity score tables (supplementary)
+│   │   └── refusal_audit_for_paper.py      Sampled refusal examples (discussion)
 │   └── slurm/                  SLURM submission wrappers
-│       ├── aies_axis_alignment.sh
-│       ├── aies_neural_rsa_10k_perms.sh
-│       └── aies_moral_status_correlations.sh
+│       ├── axis_alignment.sh
+│       ├── neural_rsa_10k_perms.sh
+│       └── moral_status_correlations.sh
 ├── data/                       Generation outputs and parsed matrices
 │   ├── exp1_behavioral/
 │   │   ├── raw/{model}/        Raw 18-capacity × 13-entity × 30-sample JSONs (generation)
@@ -159,7 +159,7 @@ REPO = Path("/mnt/cup/labs/graziano/rachel/mind_rep")
 To reproduce locally, either (a) replicate that directory structure, or
 (b) search-replace the `REPO =` line in each script to point at your local
 clone. The **standalone table and figure generators**
-(`aies_refusal_tables.py`, `aies_procrustes_table.py`, `aies_fig2_mind_spaces.py`)
+(`refusal_tables.py`, `procrustes_table.py`, `fig2_mind_spaces.py`)
 resolve their paths relative to this repo and run directly on the bundled
 snapshot — no path edits needed.
 
@@ -167,22 +167,22 @@ snapshot — no path edits needed.
 
 ```
 # Tables 1 & 5 — refusal rates (runs on the bundled snapshot)
-python code/comparisons/aies_refusal_tables.py
+python code/comparisons/refusal_tables.py
 
 # Table 3 — Procrustes (reads results/exp1_behavioral/axis_alignment_summary.csv)
-python code/comparisons/aies_procrustes_table.py
+python code/comparisons/procrustes_table.py
 
 # Figure 2 — combined generation/logit mind spaces (runs on the bundled snapshot)
-python code/comparisons/aies_fig2_mind_spaces.py
+python code/comparisons/fig2_mind_spaces.py
 
 # Table 2 — axis alignment (≈30 sec)
-python code/comparisons/aies_axis_alignment.py
+python code/comparisons/axis_alignment.py
 
 # Tables 6 & 7 — mind→moral summaries
-python code/comparisons/aies_mind_moral_summary_tables.py
+python code/comparisons/mind_moral_summary_tables.py
 
 # Figure 3 — 10k-perm layerwise neural RSA (≈1 hour on SLURM)
-sbatch code/slurm/aies_neural_rsa_10k_perms.sh
+sbatch code/slurm/neural_rsa_10k_perms.sh
 ```
 
 ### Re-eliciting model data
@@ -202,7 +202,7 @@ Then apply the smart parser to the stored generation responses to produce the
 canonical `*_smartparse.npz` matrices the analyses consume:
 
 ```
-python code/comparisons/aies_smart_reparse.py
+python code/comparisons/smart_reparse.py
 ```
 
 ## Key methodological decisions

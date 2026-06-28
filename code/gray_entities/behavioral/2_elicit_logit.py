@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES paper 2: clean logit extraction with assistant-prefix Rating prompt.
+this study: clean logit extraction with assistant-prefix Rating prompt.
 
 This is the v2 of the logit-extraction protocol. The original `4h_logit_likert.py`
 and `4j_logit_pairwise.py` placed "Rating: " inside the user turn, so after the

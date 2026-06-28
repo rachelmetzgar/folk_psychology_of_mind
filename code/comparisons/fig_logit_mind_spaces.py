@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES paper 2 mind-spaces figures, built from logit data.
+this study mind-spaces figures, built from logit data.
 
 Produces two figures parallel to paper 1's fig 5 (Likert) and fig 3
 (pairwise) but using the logit-extracted expected-rating coordinates:
@@ -56,7 +56,7 @@ LABEL_OFFSETS = {
 CAP_LIST = list(CAPACITY_NAMES)
 EXP_IDX = [CAP_LIST.index(c) for c in CAP_LIST if CAPACITY_PROMPTS[c][1] == "E"]
 AGE_IDX = [CAP_LIST.index(c) for c in CAP_LIST if CAPACITY_PROMPTS[c][1] == "A"]
-OUT_DIR = REPO / "exp_4" / "writeup" / "AIES" / "figures"
+OUT_DIR = REPO / "exp_4" / "writeup" / "folk_psychology" / "figures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 SAT_LO, SAT_HI = 0.18, 1.00
 OFF_SCALE_REFUSAL = 0.50

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES supplementary per-entity score tables.
+Supplementary per-entity score tables.
 
 For each (model, entity, dimension), report the mean Likert score and SD on:
 
@@ -14,8 +14,8 @@ For each (model, entity, dimension), report the mean Likert score and SD on:
       variability of the per-capacity entity win-rate).
 
 Outputs:
-    exp_4/writeup/AIES/figures/per_entity_likert_table.{csv,html}
-    exp_4/writeup/AIES/figures/per_entity_pairwise_table.{csv,html}
+    exp_4/writeup/folk_psychology/figures/per_entity_likert_table.{csv,html}
+    exp_4/writeup/folk_psychology/figures/per_entity_pairwise_table.{csv,html}
 """
 import csv
 import json
@@ -31,7 +31,7 @@ from entities.gray_entities import (
     GRAY_ET_AL_SCORES, CAPACITY_PROMPTS, CAPACITY_NAMES,
 )
 from utils.report_utils import MODEL_LABELS
-from aies_parser_config import REPEATED_INDIVIDUAL_MATRIX
+from parser_config import REPEATED_INDIVIDUAL_MATRIX
 
 MODELS = [
     "llama2_13b_chat", "llama3_8b_instruct",
@@ -51,7 +51,7 @@ CAP_LIST = list(CAPACITY_NAMES)
 EXP_IDX = [CAP_LIST.index(c) for c in EXP_CAPS]
 AGE_IDX = [CAP_LIST.index(c) for c in AGE_CAPS]
 MIN_VALID_FOR_REPORT = 10
-OUT_DIR = REPO / "exp_4" / "writeup" / "AIES" / "figures"
+OUT_DIR = REPO / "exp_4" / "writeup" / "folk_psychology" / "figures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

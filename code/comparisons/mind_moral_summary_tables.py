@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build three summary tables of mind → moral-status correlations for the AIES
+Build three summary tables of mind → moral-status correlations for this
 writeup, reading the two per-protocol correlation CSVs produced by
 `gray_entities/moral_status/6_correlate_with_mind.py`.
 
@@ -31,7 +31,7 @@ Outputs:
       mind_moral_per_mind_dim_summary_{generation,logit}.csv
       mind_moral_per_judgment_summary_{generation,logit}.csv
       mind_moral_per_type_summary_{generation,logit}.csv
-  exp_4/writeup/AIES/likert_only_handoff/tables/
+  exp_4/writeup/folk_psychology/likert_only_handoff/tables/
       table_moral_per_mind_dim.tex
       table_moral_per_judgment.tex
       table_moral_per_type.tex
@@ -66,7 +66,7 @@ CSV_IN = {
 }
 
 CSV_OUT_DIR = REPO / "exp_4" / "results" / "comparisons" / "moral_status"
-TEX_OUT_DIR = REPO / "exp_4" / "writeup" / "AIES" / "likert_only_handoff" / "tables"
+TEX_OUT_DIR = REPO / "exp_4" / "writeup" / "folk_psychology" / "likert_only_handoff" / "tables"
 TEX_OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

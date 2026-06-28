@@ -2,7 +2,7 @@
 """Neural layerwise RSA with 10,000 permutations (fMRI-standard).
 
 Produces three figures in three subfolders + raw JSON:
-  exp_4/writeup/AIES/neural_rsa_10k_perms/
+  exp_4/writeup/folk_psychology/neural_rsa_10k_perms/
     uncorrected/fig_neural_rsa_uncorrected.{pdf,png}
     fdr_full/fig_neural_rsa_fdr_full.{pdf,png}
     cluster/fig_neural_rsa_cluster.{pdf,png}
@@ -40,7 +40,7 @@ N_PERM = 10000
 RNG_SEED = 20260601
 CLUSTER_THRESHOLD = 0.05
 
-OUT_BASE = REPO/"exp_4"/"writeup"/"AIES"/"neural_rsa_10k_perms"
+OUT_BASE = REPO/"exp_4"/"writeup" / "folk_psychology"/"neural_rsa_10k_perms"
 for sub in ("uncorrected", "fdr_full", "cluster"):
     (OUT_BASE/sub).mkdir(parents=True, exist_ok=True)
 

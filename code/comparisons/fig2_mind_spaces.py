@@ -36,8 +36,8 @@ import matplotlib.pyplot as plt
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))   # so `entities` package imports resolve
-from aies_paper_labels import REPO_ROOT, MODELS
-from aies_mind_space_icons import plot_entity_icons
+from paper_labels import REPO_ROOT, MODELS
+from mind_space_icons import plot_entity_icons
 from entities.gray_entities import CAPACITY_PROMPTS, CAPACITY_NAMES
 
 from utils.report_utils import MODEL_LABELS

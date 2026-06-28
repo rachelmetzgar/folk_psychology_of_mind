@@ -11,7 +11,7 @@ For each (model, protocol, judgment, entity), the cell value is:
 
 Outputs:
   exp_4/results/comparisons/moral_status/moral_per_entity_ratings_{gen,logit}.csv
-  exp_4/writeup/AIES/likert_only_handoff/moral_per_entity_ratings.html
+  exp_4/writeup/folk_psychology/likert_only_handoff/moral_per_entity_ratings.html
 """
 import csv
 import sys
@@ -24,7 +24,7 @@ sys.path.insert(0, str(REPO / "exp_4" / "code"))
 sys.path.insert(0, str(REPO / "exp_4" / "code" / "comparisons"))
 from utils.report_utils import MODEL_LABELS
 from entities.gray_entities import ENTITY_NAMES
-from aies_parser_config import RATING_MATRIX_MORAL
+from parser_config import RATING_MATRIX_MORAL
 
 MODELS = ["llama2_13b_chat", "llama3_8b_instruct",
           "gemma2_2b_it", "gemma2_9b_it",
@@ -393,13 +393,13 @@ analysis.</p>
 <li>Generation: <code>exp_4/results/{{model}}/gray_entities/moral_status/likert/data/rating_matrix_smartparse.npz</code></li>
 <li>Logit: <code>exp_4/results/{{model}}/gray_entities/moral_status/likert/data/logit_v2_judgment_matrix.npz</code></li>
 <li>Long CSVs: <code>exp_4/results/comparisons/moral_status/moral_per_entity_ratings_{{generation,logit}}.csv</code></li>
-<li>Generator: <code>exp_4/code/comparisons/aies_moral_per_entity_ratings.py</code></li>
+<li>Generator: <code>exp_4/code/comparisons/moral_per_entity_ratings.py</code></li>
 </ul>
 
 </body>
 </html>
 """
-    out_html = (REPO / "exp_4" / "writeup" / "AIES" / "likert_only_handoff"
+    out_html = (REPO / "exp_4" / "writeup" / "folk_psychology" / "likert_only_handoff"
                 / "moral_per_entity_ratings.html")
     out_html.write_text(html)
     print(f"wrote {out_html}  ({out_html.stat().st_size // 1024} KB)")

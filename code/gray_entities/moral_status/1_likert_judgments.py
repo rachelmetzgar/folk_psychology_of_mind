@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES Experiment 3 — Moral-status Likert ratings (Gray et al. judgment prompts).
+Experiment 3 — Moral-status Likert ratings (Gray et al. judgment prompts).
 
 Mirrors the structure of `4e_repeated_sampling.py` (individual paradigm) but
 queries each model on Gray et al.'s 6 judgment prompts adapted to a 1-5

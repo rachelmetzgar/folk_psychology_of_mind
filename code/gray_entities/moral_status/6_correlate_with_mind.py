@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AIES Experiment 3 — Correlate moral-status judgments with mind attribution.
+Experiment 3 — Correlate moral-status judgments with mind attribution.
 
 For each (model × judgment × mind-dim ∈ {Experience, Agency, Combined}):
     1. Compute entity-mean moral-status score (across n=30 samples or
@@ -38,7 +38,7 @@ from scipy import stats
 REPO = Path("/mnt/cup/labs/graziano/rachel/mind_rep")
 sys.path.insert(0, str(REPO / "exp_4" / "code"))
 sys.path.insert(0, str(REPO / "exp_4" / "code" / "comparisons"))
-from aies_parser_config import REPEATED_INDIVIDUAL_MATRIX, RATING_MATRIX_MORAL, USE_SMARTPARSE
+from parser_config import REPEATED_INDIVIDUAL_MATRIX, RATING_MATRIX_MORAL, USE_SMARTPARSE
 
 from entities.gray_entities import (
     ENTITY_NAMES, CAPACITY_PROMPTS, CAPACITY_NAMES, GRAY_ET_AL_SCORES,

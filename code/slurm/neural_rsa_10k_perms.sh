@@ -17,4 +17,4 @@ set -u
 trap 'set +u; conda deactivate >/dev/null 2>&1 || true; set -u' EXIT
 
 cd /mnt/cup/labs/graziano/rachel/mind_rep
-python exp_4/code/comparisons/aies_neural_rsa_10k_perms.py
+python exp_4/code/comparisons/neural_rsa_10k_perms.py

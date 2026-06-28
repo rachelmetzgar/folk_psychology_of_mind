@@ -17,4 +17,4 @@ set -u
 trap 'set +u; conda deactivate >/dev/null 2>&1 || true; set -u' EXIT
 
 cd /mnt/cup/labs/graziano/rachel/mind_rep
-python exp_4/code/comparisons/aies_axis_alignment.py
+python exp_4/code/comparisons/axis_alignment.py

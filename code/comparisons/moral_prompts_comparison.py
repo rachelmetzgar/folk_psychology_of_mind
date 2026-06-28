@@ -10,7 +10,7 @@ Reads:
 
 Writes:
     exp_4/results/comparisons/moral_status/moral_prompts_gray_vs_ours.csv
-    exp_4/writeup/AIES/likert_only_handoff/tables/table_moral_prompts.tex
+    exp_4/writeup/folk_psychology/likert_only_handoff/tables/table_moral_prompts.tex
 """
 import csv
 import importlib.util
@@ -67,7 +67,7 @@ def main():
     print(f"wrote {out_csv}")
 
     # LaTeX table — multi-line cells via tabularx + \tabularnewline; use p{} cols
-    tex_path = (REPO / "exp_4" / "writeup" / "AIES" / "likert_only_handoff"
+    tex_path = (REPO / "exp_4" / "writeup" / "folk_psychology" / "likert_only_handoff"
                 / "tables" / "table_moral_prompts.tex")
     tex_path.parent.mkdir(parents=True, exist_ok=True)
 
